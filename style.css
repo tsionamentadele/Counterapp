@@ -1,0 +1,39 @@
+   body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .counter{
+            display: flex;
+            gap:10px
+        }
+        button{
+            background-color: antiquewhite;
+            border: none;
+            border-radius: 10px;
+            width:6em;
+
+        }
+        button:hover{
+            background-color: black;
+            color: aliceblue;
+        }
+        #value{
+            font-family: sans-serif;
+            /* transition: color 0.3s ease, transform 0.1s ease; */
+        }
+        #reset{
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            width: 5rem;
+            height: 50px;
+        }
+        #reset:hover{
+            background-color: red;
+            color: white;
+        }
