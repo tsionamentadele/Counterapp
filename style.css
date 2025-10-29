@@ -6,6 +6,10 @@
             flex-direction: column;
             gap: 10px;
         }
+        h1{
+            font-family: sans-serif;
+            color: chocolate;
+        }
         .counter{
             display: flex;
             gap:10px
